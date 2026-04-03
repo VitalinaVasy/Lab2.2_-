@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Списки</title>
+
+<style>
+.list1 {
+    list-style-type: circle;
+}
+
+.list2 {
+    list-style-type: decimal-leading-zero;
+}
+
+/* список з @ */
+.list3 {
+    list-style: none;
+}
+.list3 li::before {
+    content: "@ ";
+    color: red;
+}
+
+/* список з картинкою */
+.list4 {
+    list-style-image: url("https://cdn-icons-png.flaticon.com/16/1828/1828884.png");
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>Зовнішній список (№2)</h2>
+
+<ol class="list2">
+
+    <li>
+        Елемент 1
+        <ul class="list1">
+            <li>Пункт 1</li>
+            <li>Пункт 2</li>
+            <li>Пункт 3</li>
+            <li>Пункт 4</li>
+            <li>Пункт 5</li>
+        </ul>
+    </li>
+
+    <li>
+        Елемент 2
+        <ul class="list4">
+            <li>Пункт 1</li>
+            <li>Пункт 2</li>
+            <li>Пункт 3</li>
+            <li>Пункт 4</li>
+            <li>Пункт 5</li>
+        </ul>
+    </li>
+
+    <li>
+        Елемент 3
+        <ul class="list3">
+            <li>Пункт 1</li>
+            <li>Пункт 2</li>
+            <li>Пункт 3</li>
+            <li>Пункт 4</li>
+            <li>Пункт 5</li>
+        </ul>
+    </li>
+
+    <li>Елемент 4</li>
+    <li>Елемент 5</li>
+
+</ol>
+
+</body>
+</html>
